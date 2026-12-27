@@ -1,0 +1,1865 @@
+{
+  "user": "Jayvee",
+  "updated": "2026-12-27T23:30:46.471Z",
+  "games": {
+    "1": {
+      "id": 1,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-01-29T16:58:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Sonic the Hedgehog",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/085573.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "53": {
+      "id": 53,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-22T23:37:03.000Z"
+      },
+      "hcChecked": false,
+      "title": "Comix Zone",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/111299.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "79": {
+      "id": 79,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-13T16:26:01.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mortal Kombat",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/054555.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "110": {
+      "id": 110,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-01-25T22:04:39.000Z"
+      },
+      "hcChecked": false,
+      "title": "Sunset Riders",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/052907.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "173": {
+      "id": 173,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-01T03:12:04.000Z"
+      },
+      "hcChecked": false,
+      "title": "Fatal Fury",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/113329.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "333": {
+      "id": 333,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-16T17:33:47.000Z"
+      },
+      "hcChecked": false,
+      "title": "Sunset Riders",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/052084.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "457": {
+      "id": 457,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-30T21:19:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "Bubsy in Claws Encounters of the Furred Kind",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/115235.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "464": {
+      "id": 464,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-01T20:10:54.000Z"
+      },
+      "hcChecked": false,
+      "title": "Final Fight",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/014626.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "471": {
+      "id": 471,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-07T23:15:57.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super Mario RPG: Legend of the Seven Stars",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/085860.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "692": {
+      "id": 692,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-04-24T23:29:38.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong",
+      "console": "Game Boy",
+      "icon": "https://media.retroachievements.org/Images/102778.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "863": {
+      "id": 863,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-11T00:58:45.000Z"
+      },
+      "hcChecked": false,
+      "title": "Congo's Caper",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/123703.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "904": {
+      "id": 904,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-03T02:15:55.000Z"
+      },
+      "hcChecked": false,
+      "title": "Fatal Fury 2",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/113342.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "906": {
+      "id": 906,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-11T18:16:06.000Z"
+      },
+      "hcChecked": false,
+      "title": "Fatal Fury",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/113330.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "949": {
+      "id": 949,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2026-05-09T18:20:52.000Z"
+      },
+      "hcChecked": true,
+      "title": "Inspector Gadget",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/118599.png",
+      "raTier": "softcore",
+      "softcoreCompletion": true
+    },
+    "1038": {
+      "id": 1038,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-02-18T23:05:23.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mortal Kombat",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/009192.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1040": {
+      "id": 1040,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-07-25T16:29:24.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mr. Do!",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/119055.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1332": {
+      "id": 1332,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-29T15:31:44.000Z"
+      },
+      "hcChecked": false,
+      "title": "World Heroes 2",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/120650.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1333": {
+      "id": 1333,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-12T00:33:58.000Z"
+      },
+      "hcChecked": false,
+      "title": "World Heroes",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/079395.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1446": {
+      "id": 1446,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-01-03T17:32:23.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super Mario Bros.",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/126543.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1447": {
+      "id": 1447,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-06T18:57:56.000Z"
+      },
+      "hcChecked": false,
+      "title": "Contra",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/079383.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1448": {
+      "id": 1448,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-06T20:26:16.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mega Man",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/024519.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1451": {
+      "id": 1451,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-02-08T21:15:13.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mega Man 2",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/082481.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1460": {
+      "id": 1460,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-29T18:44:15.000Z"
+      },
+      "hcChecked": false,
+      "title": "Bubble Bobble",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/128256.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1465": {
+      "id": 1465,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-30T19:51:39.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong Jr.",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/024531.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1466": {
+      "id": 1466,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-23T13:41:07.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/164222.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1480": {
+      "id": 1480,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-02-18T23:32:37.000Z"
+      },
+      "hcChecked": false,
+      "title": "Kung Fu",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/150090.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1483": {
+      "id": 1483,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-15T23:29:02.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mega Man 3",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/082508.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1488": {
+      "id": 1488,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-07T22:00:52.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mickey Mousecapade",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/072540.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1515": {
+      "id": 1515,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-12T12:25:05.000Z"
+      },
+      "hcChecked": false,
+      "title": "1942",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/043934.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1524": {
+      "id": 1524,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2025-10-09T17:05:18.000Z"
+      },
+      "hcChecked": false,
+      "title": "Adventure Island II",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/157552.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "1526": {
+      "id": 1526,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2025-10-08T21:17:50.000Z"
+      },
+      "hcChecked": false,
+      "title": "Adventure Island",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/157539.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "1556": {
+      "id": 1556,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-10T20:48:44.000Z"
+      },
+      "hcChecked": false,
+      "title": "Balloon Fight",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/123704.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1628": {
+      "id": 1628,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-01-10T18:40:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Commando",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/049185.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1657": {
+      "id": 1657,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-14T18:02:56.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong 3",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/024530.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1710": {
+      "id": 1710,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-02-22T19:23:11.000Z"
+      },
+      "hcChecked": false,
+      "title": "Ghosts 'n Goblins",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/042742.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1729": {
+      "id": 1729,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-02T23:05:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Gun.Smoke",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/160904.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1773": {
+      "id": 1773,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-14T20:45:17.000Z"
+      },
+      "hcChecked": false,
+      "title": "Karate Champ",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/122792.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1824": {
+      "id": 1824,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-24T13:49:24.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mario Bros.",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/117055.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1829": {
+      "id": 1829,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-29T17:28:19.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mega Man 4",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/082509.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "1989": {
+      "id": 1989,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-26T17:31:21.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super C",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/125066.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2017": {
+      "id": 2017,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-29T17:03:01.000Z"
+      },
+      "hcChecked": false,
+      "title": "Tennis",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/129803.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2045": {
+      "id": 2045,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-14T02:29:06.000Z"
+      },
+      "hcChecked": false,
+      "title": "Track & Field",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/081063.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2140": {
+      "id": 2140,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-03T12:52:07.000Z"
+      },
+      "hcChecked": false,
+      "title": "Splatterhouse: Wanpaku Graffiti",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/128936.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2175": {
+      "id": 2175,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-02T16:25:13.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dig Dug",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/079387.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2253": {
+      "id": 2253,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-26T11:30:11.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mega Man: Dr. Wily's Revenge",
+      "console": "Game Boy",
+      "icon": "https://media.retroachievements.org/Images/028004.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2276": {
+      "id": 2276,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2025-04-06T12:35:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Bomberman",
+      "console": "PC Engine/TurboGrafx-16",
+      "icon": "https://media.retroachievements.org/Images/107906.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "2374": {
+      "id": 2374,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-23T15:54:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Clock Tower",
+      "console": "SNES/Super Famicom",
+      "icon": "https://media.retroachievements.org/Images/042130.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2444": {
+      "id": 2444,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-14T21:09:29.000Z"
+      },
+      "hcChecked": false,
+      "title": "Yie Ar Kung-Fu",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/129568.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "2623": {
+      "id": 2623,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-06-08T23:39:08.000Z"
+      },
+      "hcChecked": false,
+      "title": "TimeSplitters",
+      "console": "PlayStation 2",
+      "icon": "https://media.retroachievements.org/Images/116530.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "3108": {
+      "id": 3108,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-28T15:25:03.000Z"
+      },
+      "hcChecked": false,
+      "title": "Battle Mania Daiginjou",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/119819.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "3396": {
+      "id": 3396,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-25T21:48:14.000Z"
+      },
+      "hcChecked": false,
+      "title": "Power Stone",
+      "console": "Dreamcast",
+      "icon": "https://media.retroachievements.org/Images/121097.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "3456": {
+      "id": 3456,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-24T22:35:36.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dead or Alive 2",
+      "console": "Dreamcast",
+      "icon": "https://media.retroachievements.org/Images/053973.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "3706": {
+      "id": 3706,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-06T13:29:44.000Z"
+      },
+      "hcChecked": false,
+      "title": "Final Fight One",
+      "console": "Game Boy Advance",
+      "icon": "https://media.retroachievements.org/Images/062590.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "3959": {
+      "id": 3959,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-26T20:38:22.000Z"
+      },
+      "hcChecked": false,
+      "title": "Spider-Man",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/066458.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4035": {
+      "id": 4035,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-21T22:32:38.000Z"
+      },
+      "hcChecked": false,
+      "title": "~Unlicensed~ Shinobi",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/013605.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4094": {
+      "id": 4094,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-02-01T16:25:03.000Z"
+      },
+      "hcChecked": false,
+      "title": "Antarctic Adventure",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/048629.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4325": {
+      "id": 4325,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-22T12:25:38.000Z"
+      },
+      "hcChecked": false,
+      "title": "Luigi's Mansion",
+      "console": "GameCube",
+      "icon": "https://media.retroachievements.org/Images/113364.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4548": {
+      "id": 4548,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-07T23:22:46.000Z"
+      },
+      "hcChecked": false,
+      "title": "Alien Syndrome",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/109874.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4756": {
+      "id": 4756,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-24T16:52:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mappy",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/065576.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4791": {
+      "id": 4791,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-24T21:40:00.000Z"
+      },
+      "hcChecked": false,
+      "title": "Front Line",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/061817.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4812": {
+      "id": 4812,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-02-16T21:03:48.000Z"
+      },
+      "hcChecked": false,
+      "title": "Circus Charlie",
+      "console": "NES/Famicom",
+      "icon": "https://media.retroachievements.org/Images/062600.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "4871": {
+      "id": 4871,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-02T14:52:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Centipede",
+      "console": "Game Boy Color",
+      "icon": "https://media.retroachievements.org/Images/056480.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "6075": {
+      "id": 6075,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-06T22:24:30.000Z"
+      },
+      "hcChecked": false,
+      "title": "Operation C",
+      "console": "Game Boy",
+      "icon": "https://media.retroachievements.org/Images/122416.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "8331": {
+      "id": 8331,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-28T18:19:43.000Z"
+      },
+      "hcChecked": false,
+      "title": "Rockman",
+      "console": "PlayStation",
+      "icon": "https://media.retroachievements.org/Images/126006.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "8571": {
+      "id": 8571,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-06T18:37:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Batman Beyond: Return of the Joker",
+      "console": "Game Boy Color",
+      "icon": "https://media.retroachievements.org/Images/113443.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "8667": {
+      "id": 8667,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-28T17:11:12.000Z"
+      },
+      "hcChecked": false,
+      "title": "Ghosts 'n Goblins",
+      "console": "Game Boy Color",
+      "icon": "https://media.retroachievements.org/Images/146101.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "9146": {
+      "id": 9146,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-14T16:31:35.000Z"
+      },
+      "hcChecked": false,
+      "title": "Top Hunter: Roddy & Cathy",
+      "console": "Neo Geo CD",
+      "icon": "https://media.retroachievements.org/Images/083834.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "9148": {
+      "id": 9148,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-22T14:48:05.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super Mario Bros.",
+      "console": "Famicom Disk System",
+      "icon": "https://media.retroachievements.org/Images/128306.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "9156": {
+      "id": 9156,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-13T17:53:59.000Z"
+      },
+      "hcChecked": false,
+      "title": "Tengai Makyou: Shinden",
+      "console": "Neo Geo CD",
+      "icon": "https://media.retroachievements.org/Images/083764.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "10020": {
+      "id": 10020,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-31T20:36:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Choplifter",
+      "console": "Master System",
+      "icon": "https://media.retroachievements.org/Images/101994.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "10034": {
+      "id": 10034,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-24T21:52:53.000Z"
+      },
+      "hcChecked": false,
+      "title": "Shinobi",
+      "console": "Master System",
+      "icon": "https://media.retroachievements.org/Images/106493.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "10082": {
+      "id": 10082,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-06T20:22:02.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super Smash Bros.",
+      "console": "Nintendo 64",
+      "icon": "https://media.retroachievements.org/Images/121474.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "10473": {
+      "id": 10473,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-16T21:01:30.000Z"
+      },
+      "hcChecked": false,
+      "title": "Killer Instinct Gold",
+      "console": "Nintendo 64",
+      "icon": "https://media.retroachievements.org/Images/073831.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "10757": {
+      "id": 10757,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-07T14:11:18.000Z"
+      },
+      "hcChecked": false,
+      "title": "Black Belt",
+      "console": "Master System",
+      "icon": "https://media.retroachievements.org/Images/124523.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11191": {
+      "id": 11191,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2025-11-05T17:52:47.000Z"
+      },
+      "hcChecked": false,
+      "title": "Pitfall!",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/054626.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "11323": {
+      "id": 11323,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-19T12:17:46.000Z"
+      },
+      "hcChecked": false,
+      "title": "Darkstalkers 3",
+      "console": "PlayStation",
+      "icon": "https://media.retroachievements.org/Images/122150.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11465": {
+      "id": 11465,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-18T12:37:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mario Bros.",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/102688.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11684": {
+      "id": 11684,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-03T12:34:16.000Z"
+      },
+      "hcChecked": false,
+      "title": "Space Invaders",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/117164.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11687": {
+      "id": 11687,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-31T12:59:22.000Z"
+      },
+      "hcChecked": false,
+      "title": "Asteroids",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/108987.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11694": {
+      "id": 11694,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-05T17:31:23.000Z"
+      },
+      "hcChecked": false,
+      "title": "Bank Heist",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/049206.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11750": {
+      "id": 11750,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-05T12:05:08.000Z"
+      },
+      "hcChecked": false,
+      "title": "Metal Slug: Super Vehicle-001",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/049652.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11759": {
+      "id": 11759,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-08T16:15:58.000Z"
+      },
+      "hcChecked": false,
+      "title": "Fatal Fury: King of Fighters (AES)",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/113327.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11795": {
+      "id": 11795,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-11T01:18:11.000Z"
+      },
+      "hcChecked": false,
+      "title": "Street Fighter III: 3rd Strike - Fight for the Future",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/065554.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11797": {
+      "id": 11797,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-30T15:32:22.000Z"
+      },
+      "hcChecked": false,
+      "title": "Waku Waku 7",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/108605.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11806": {
+      "id": 11806,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-12T20:27:23.000Z"
+      },
+      "hcChecked": false,
+      "title": "Marvel vs. Capcom: Clash of Super Heroes",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/106812.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11808": {
+      "id": 11808,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-31T02:54:13.000Z"
+      },
+      "hcChecked": false,
+      "title": "Street Fighter II: The World Warrior",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/117040.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11853": {
+      "id": 11853,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2025-08-24T22:32:22.000Z"
+      },
+      "hcChecked": false,
+      "title": "Shinobi",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/110100.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "11932": {
+      "id": 11932,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-16T20:28:00.000Z"
+      },
+      "hcChecked": false,
+      "title": "Sunset Riders",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/174966.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "11951": {
+      "id": 11951,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-01T17:52:46.000Z"
+      },
+      "hcChecked": false,
+      "title": "Popeye",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/072185.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12067": {
+      "id": 12067,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-21T18:24:36.000Z"
+      },
+      "hcChecked": false,
+      "title": "Crime City",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/079303.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12085": {
+      "id": 12085,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-07-25T12:28:51.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dead Connection",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/125595.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12154": {
+      "id": 12154,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-07-26T12:46:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "Golden Axe",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/036853.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12221": {
+      "id": 12221,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-15T16:09:12.000Z"
+      },
+      "hcChecked": false,
+      "title": "Night Warriors: Darkstalkers' Revenge",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/059175.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12321": {
+      "id": 12321,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-12T19:11:05.000Z"
+      },
+      "hcChecked": false,
+      "title": "Ninja Baseball Bat Man",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/150404.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12326": {
+      "id": 12326,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-13T21:17:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Night Striker",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/079488.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12341": {
+      "id": 12341,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-15T19:48:19.000Z"
+      },
+      "hcChecked": false,
+      "title": "Power Instinct",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/118312.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12355": {
+      "id": 12355,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2026-05-09T23:15:19.000Z"
+      },
+      "hcChecked": true,
+      "title": "Splatterhouse",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/057186.png",
+      "raTier": "softcore",
+      "softcoreCompletion": true
+    },
+    "12359": {
+      "id": 12359,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-14T20:13:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Rambo III",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/059522.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12383": {
+      "id": 12383,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-04-25T18:40:19.000Z"
+      },
+      "hcChecked": false,
+      "title": "Sly Spy",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/042389.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12393": {
+      "id": 12393,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-08T17:17:58.000Z"
+      },
+      "hcChecked": false,
+      "title": "Super Contra",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/112005.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12394": {
+      "id": 12394,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-01T15:23:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "Contra",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/108513.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12442": {
+      "id": 12442,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-04T17:35:11.000Z"
+      },
+      "hcChecked": false,
+      "title": "Superman",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/055703.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12491": {
+      "id": 12491,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-06T14:22:39.000Z"
+      },
+      "hcChecked": false,
+      "title": "SegaSonic Cosmo Fighter Galaxy Patrol",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/108339.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12526": {
+      "id": 12526,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-20T00:37:55.000Z"
+      },
+      "hcChecked": false,
+      "title": "Space Invaders",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/069896.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12611": {
+      "id": 12611,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-30T18:25:25.000Z"
+      },
+      "hcChecked": false,
+      "title": "Ninja Gaiden",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/095082.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12617": {
+      "id": 12617,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-13T19:18:21.000Z"
+      },
+      "hcChecked": false,
+      "title": "Battle Shark",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/125388.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12773": {
+      "id": 12773,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-25T01:11:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "Berzerk",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/047832.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12900": {
+      "id": 12900,
+      "tier": "softcore",
+      "dates": {
+        "softcoreAt": "2026-05-08T01:11:12.000Z"
+      },
+      "hcChecked": false,
+      "title": "Enduro",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/106805.png",
+      "raTier": "softcore",
+      "softcoreCompletion": false
+    },
+    "12905": {
+      "id": 12905,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-13T23:06:02.000Z"
+      },
+      "hcChecked": false,
+      "title": "Basic Math",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/047809.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12912": {
+      "id": 12912,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-29T15:18:43.000Z"
+      },
+      "hcChecked": false,
+      "title": "Boxing",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/113436.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "12999": {
+      "id": 12999,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-09T21:30:02.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dig Dug",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/064129.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13014": {
+      "id": 13014,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-17T22:17:28.000Z"
+      },
+      "hcChecked": false,
+      "title": "Galaxian",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/116775.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13094": {
+      "id": 13094,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-24T14:26:11.000Z"
+      },
+      "hcChecked": false,
+      "title": "Pac-Man",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/051241.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13095": {
+      "id": 13095,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-30T21:44:09.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/107021.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13138": {
+      "id": 13138,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-28T23:34:47.000Z"
+      },
+      "hcChecked": false,
+      "title": "Battlezone",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/117774.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13170": {
+      "id": 13170,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-01T12:55:00.000Z"
+      },
+      "hcChecked": false,
+      "title": "Missile Command",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/120410.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13213": {
+      "id": 13213,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-05T20:51:32.000Z"
+      },
+      "hcChecked": false,
+      "title": "Pitfall II: Lost Caverns",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/120184.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13315": {
+      "id": 13315,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-14T14:18:30.000Z"
+      },
+      "hcChecked": false,
+      "title": "Robot Tank",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/109834.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13323": {
+      "id": 13323,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-13T15:06:25.000Z"
+      },
+      "hcChecked": false,
+      "title": "Donkey Kong Junior",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/121604.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "13361": {
+      "id": 13361,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-07-25T11:37:24.000Z"
+      },
+      "hcChecked": false,
+      "title": "Food Fight",
+      "console": "Atari 7800",
+      "icon": "https://media.retroachievements.org/Images/148551.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "14062": {
+      "id": 14062,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-31T15:33:33.000Z"
+      },
+      "hcChecked": false,
+      "title": "Combat",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/144294.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "14360": {
+      "id": 14360,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-29T14:37:23.000Z"
+      },
+      "hcChecked": false,
+      "title": "Superman",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/072249.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "14402": {
+      "id": 14402,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-22T02:36:34.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dragster",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/109278.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "14415": {
+      "id": 14415,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-01-08T21:28:27.000Z"
+      },
+      "hcChecked": false,
+      "title": "JoJo's Bizarre Adventure",
+      "console": "PlayStation",
+      "icon": "https://media.retroachievements.org/Images/160909.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "14976": {
+      "id": 14976,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-21T00:32:52.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mortal Kombat",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/036812.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "15087": {
+      "id": 15087,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-08T18:15:54.000Z"
+      },
+      "hcChecked": false,
+      "title": "BadLands",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/154361.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "15402": {
+      "id": 15402,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-03-04T16:18:20.000Z"
+      },
+      "hcChecked": false,
+      "title": "Mortal Kombat",
+      "console": "Sega CD",
+      "icon": "https://media.retroachievements.org/Images/125280.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "15565": {
+      "id": 15565,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-13T23:46:13.000Z"
+      },
+      "hcChecked": false,
+      "title": "Ring King",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/124198.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "16352": {
+      "id": 16352,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-08-29T17:08:02.000Z"
+      },
+      "hcChecked": false,
+      "title": "Kung-Fu Master",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/117780.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "16677": {
+      "id": 16677,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-20T01:09:55.000Z"
+      },
+      "hcChecked": false,
+      "title": "X-Men: Mutant Academy 2",
+      "console": "PlayStation",
+      "icon": "https://media.retroachievements.org/Images/102613.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "16945": {
+      "id": 16945,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-03T16:34:31.000Z"
+      },
+      "hcChecked": false,
+      "title": "Kung-Fu Master",
+      "console": "Atari 7800",
+      "icon": "https://media.retroachievements.org/Images/105647.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "17048": {
+      "id": 17048,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-07-28T23:50:34.000Z"
+      },
+      "hcChecked": false,
+      "title": "~Homebrew~ ~Demo~ Mega Man",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/047948.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "17322": {
+      "id": 17322,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-09-08T17:08:32.000Z"
+      },
+      "hcChecked": false,
+      "title": "Jawbreaker",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/140804.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "17421": {
+      "id": 17421,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-10-01T14:21:34.000Z"
+      },
+      "hcChecked": false,
+      "title": "Frogger",
+      "console": "Atari 2600",
+      "icon": "https://media.retroachievements.org/Images/052563.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "17496": {
+      "id": 17496,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-08-05T20:27:53.000Z"
+      },
+      "hcChecked": false,
+      "title": "Jurassic Park",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/093193.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "19181": {
+      "id": 19181,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-27T18:29:25.000Z"
+      },
+      "hcChecked": false,
+      "title": "Bloody Roar 3",
+      "console": "PlayStation 2",
+      "icon": "https://media.retroachievements.org/Images/076198.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "19839": {
+      "id": 19839,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-18T13:02:42.000Z"
+      },
+      "hcChecked": false,
+      "title": "The Outfoxies",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/063610.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "20695": {
+      "id": 20695,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-12-16T11:51:45.000Z"
+      },
+      "hcChecked": false,
+      "title": "Shrek: SuperSlam",
+      "console": "PlayStation 2",
+      "icon": "https://media.retroachievements.org/Images/088031.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "21399": {
+      "id": 21399,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-29T21:29:46.000Z"
+      },
+      "hcChecked": false,
+      "title": "Dream Mix TV: World Fighters",
+      "console": "PlayStation 2",
+      "icon": "https://media.retroachievements.org/Images/120892.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "24052": {
+      "id": 24052,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-06T21:13:32.000Z"
+      },
+      "hcChecked": false,
+      "title": "The King of Fighters: Evolution",
+      "console": "Dreamcast",
+      "icon": "https://media.retroachievements.org/Images/083589.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "28647": {
+      "id": 28647,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2025-11-27T22:15:38.000Z"
+      },
+      "hcChecked": false,
+      "title": "Kinnikuman: Muscle Grand Prix 2 - Tokumori",
+      "console": "PlayStation 2",
+      "icon": "https://media.retroachievements.org/Images/108246.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "28666": {
+      "id": 28666,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-07-24T00:54:05.000Z"
+      },
+      "hcChecked": false,
+      "title": "Power Stone",
+      "console": "Arcade",
+      "icon": "https://media.retroachievements.org/Images/124006.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    },
+    "38020": {
+      "id": 38020,
+      "tier": "beaten_hc",
+      "dates": {
+        "beatenHcAt": "2026-05-10T21:13:13.000Z"
+      },
+      "hcChecked": false,
+      "title": "~Homebrew~ Fatal Fury One",
+      "console": "Genesis/Mega Drive",
+      "icon": "https://media.retroachievements.org/Images/124547.png",
+      "raTier": "beaten_hc",
+      "softcoreCompletion": false
+    }
+  }
+}
